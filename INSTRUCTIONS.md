@@ -21,7 +21,7 @@ This repository is the library. Paths are relative to its root. Work on branch m
 5. When a book's `pages_done` reaches `total_pages` and the check passes, move its PDF from `to-digitize/` to `done-digitizing/` (`mv -n`). The Markdown file stays in `output/`. Never move an unfinished book.
 
 ## Format (match the existing output file)
-- Front matter: title, author, volume, total_pages (PDF page count), pages_done: 1-N, proofread: false.
+- Front matter: title, author, volume, genre, total_pages (PDF page count), pages_done: 1-N, proofread: false.
 - One `## [ص N]` heading per PDF page, in order, even for a blank page. N = PDF page number (check it equals the printed number; if not, record the printed number and note the difference in the front matter).
 - A page's text goes under its own heading, even when a sentence runs across pages. Do not repeat the running header or page number.
 - Chapter headings: `###` (sub-headings `####`). Blank line between paragraphs.
@@ -29,11 +29,14 @@ This repository is the library. Paths are relative to its root. Work on branch m
 - Footnotes: `[^n]` in the text, numbered continuously through the file (continue from the highest existing number); definitions `[^n]: ...` at the end of the same page section, one line each. A footnote that continues onto the next page stays whole with its first page.
 - Anything unreadable: say so in [square brackets]; never guess silently.
 
+## Genre
+Every output file has a `genre:` line, copied from the book's "Genre" column in QUEUE.md. It is one name, spelled exactly as in `mcp-server/genres.json` (the Shamela categories). If a book has none, choose the closest from that list, write it in the queue row and the file, and say so in the report. All volumes of a book get the same genre.
+
 ## Check before each save
 Page headings run 1..pages_done with no gap or repeat; every footnote reference has exactly one definition and the reverse.
 
 ## Update the queue
-At the end of every run, including one that stops early or skips, update the book's row in QUEUE.md (pages done, status, date) and add one line to the top of the run log. Change nothing else there except the "Not in the queue" list.
+At the end of every run, including one that stops early or skips, update the book's row in QUEUE.md (pages done, status, date, genre if empty) and add one line to the top of the run log. Change nothing else there except the "Not in the queue" list.
 
 ## Report
 End with: book, pages added, total done, and anything uncertain.
