@@ -14,9 +14,9 @@ This repository is the library. Paths are relative to its root. Work on branch m
 
 ## Each run
 1. Read `to-digitize/QUEUE.md`. Work on the first PDF in its table that is not finished. A PDF in `to-digitize/` that is not in the table is not started: add its name under "Not in the queue" and mention it in the report. If nothing in the table is left, say so and stop.
-2. Do that book's "Pages per run" (default 100; if 5 or fewer would be left, do them too). One book per run. The book's custom rules in QUEUE.md, and those under "All books", override the defaults here. They never override the weekly usage limit or the ban on deleting. The output file's `pages_done` is the true progress.
-3. Stage the PDF into the workspace, render pages with `pdftoppm -gray -r 100 -png`, and type them by reading the page images. No OCR. Do not proofread-correct the author: keep the text as printed, including apparent misprints.
-4. Save after every 10 pages: stage the current output file fresh, append, update `pages_done`, check, and commit it back. A stopped run then resumes from `pages_done`. Never retype or rewrite earlier pages.
+2. Do that book's "Pages per run" (default 100; if 5 or fewer would be left, do them too). One book per run. The book's custom rules in QUEUE.md, and those under "All books", override the defaults here. They never override the weekly run cap or the ban on deleting. The output file's `pages_done` is the true progress.
+3. Render pages with `pdftoppm -gray -r 100 -png`, and type them by reading the page images. No OCR. Do not proofread-correct the author: keep the text as printed, including apparent misprints.
+4. Save after every 10 pages: append, update `pages_done`, check, commit and push. A stopped run then resumes from `pages_done`. Never retype or rewrite earlier pages.
 
 5. When a book's `pages_done` reaches `total_pages` and the check passes, move its PDF from `to-digitize/` to `done-digitizing/` (`mv -n`). The Markdown file stays in `output/`. Never move an unfinished book.
 
