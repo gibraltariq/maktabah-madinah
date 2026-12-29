@@ -21,7 +21,8 @@ This repository is the library. Paths are relative to its root. Work on branch m
 5. When a book's `pages_done` reaches `total_pages` and the check passes, move its PDF from `to-digitize/` to `done-digitizing/` (`mv -n`). The Markdown file stays in `output/`. Never move an unfinished book.
 
 ## Format (match the existing output file)
-- Front matter: title, author, volume, genre, total_pages (PDF page count), pages_done: 1-N, proofread: false.
+- Front matter: title, author, volume, genre, total_pages (PDF page count), pages_done: 1-N, proofread: false, source_pdf.
+- `source_pdf:` the exact file name (no folder) of every PDF used to type this file, separated by ` | `.
 - One `## [ص N]` heading per PDF page, in order, even for a blank page. N = PDF page number (check it equals the printed number; if not, record the printed number and note the difference in the front matter).
 - A page's text goes under its own heading, even when a sentence runs across pages. Do not repeat the running header or page number.
 - Chapter headings: `###` (sub-headings `####`). Blank line between paragraphs.
