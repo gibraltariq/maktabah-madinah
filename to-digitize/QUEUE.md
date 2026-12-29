@@ -4,7 +4,7 @@ Books are digitized from top to bottom. Reorder the lines to change the order.
 
 | # | PDF | Pages per run | Pages done | Status | Last run |
 |---|-----|---------------|------------|--------|----------|
-| 1 | مغنى قراء مختصر ، ج1.pdf | 100 | 300 / 505 | in progress | 2026-12-29 |
+| 1 | مغنى قراء مختصر ، ج1.pdf | 100 | 400 / 505 | in progress | 2026-12-29 |
 | 2 | مغنى قراء مختصر ، ج2.pdf | 100 | 0 / 445 | waiting | |
 | 3 | مغنى قراء مختصر ، ج3.pdf | 100 | 0 / 521 | waiting | |
 | 4 | مغنى قراء مختصر ،ج4.pdf | 100 | 0 / 541 | waiting | |
@@ -34,4 +34,5 @@ PDFs found in this folder but not listed above. Move a line into the table to st
 
 ## Run log
 (newest first; one line per run)
+- 2026-12-29: مغني قراء المختصر ج1, pages 301-400 added (400/505), check passed; run 2 of 5 this week.
 - 2026-12-29: مغني قراء المختصر ج1, pages 201-300 added (300/505), check passed; weekly usage 9% at start, 10% at last check.
