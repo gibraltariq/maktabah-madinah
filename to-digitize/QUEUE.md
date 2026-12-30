@@ -1,22 +1,22 @@
 # Queue
 
-Books are digitized from top to bottom. Reorder the lines to change the order.
+Books are digitized from top to bottom. Reorder the lines to change the order. "Claimed by" is who is typing the book; empty means free (see Claims in ../INSTRUCTIONS.md).
 
-| # | PDF | Pages per run | Pages done | Status | Last run | Genre |
-|---|-----|---------------|------------|--------|----------|-------|
-| 1 | مغنى قراء مختصر ، ج1.pdf | 100 | 505 / 505 | done | 2026-12-29 | الفقه المالكي |
-| 2 | مغنى قراء مختصر ، ج2.pdf | 100 | 200 / 445 | in progress | 2026-12-30 | الفقه المالكي |
-| 3 | مغنى قراء مختصر ، ج3.pdf | 100 | 0 / 521 | waiting | | الفقه المالكي |
-| 4 | مغنى قراء مختصر ،ج4.pdf | 100 | 0 / 541 | waiting | | الفقه المالكي |
-| 5 | حاشية الرهوني ج1.pdf | 20 | 0 / 442 | waiting | | الفقه المالكي |
-| 6 | حاشية الرهوني ج2.pdf | 20 | 0 / 468 | waiting | | الفقه المالكي |
-| 7 | حاشية الرهوني ج3.pdf | 20 | 0 / 294 | waiting | | الفقه المالكي |
-| 8 | حاشية الرهوني ج4.pdf | 20 | 0 / 276 | waiting | | الفقه المالكي |
-| 9 | حاشية الرهوني ج5.pdf | 20 | 0 / 413 | waiting | | الفقه المالكي |
-| 10 | حاشية الرهوني ج6.pdf | 20 | 0 / 364 | waiting | | الفقه المالكي |
-| 11 | حاشية الرهوني ج7.pdf | 20 | 0 / 526 | waiting | | الفقه المالكي |
-| 12 | حاشية الرهوني ج8.pdf | 20 | 0 / 358 | waiting | | الفقه المالكي |
-| 13 | تحفة_المريد_شرح_جوهرة_التوحيد.pdf | 100 | 0 / 253 | waiting | | العقيدة |
+| # | PDF | Pages per run | Pages done | Status | Last run | Genre | Claimed by |
+|---|-----|---------------|------------|--------|----------|-------|------------|
+| 1 | مغنى قراء مختصر ، ج1.pdf | 100 | 505 / 505 | done | 2026-12-29 | الفقه المالكي | gibraltariq |
+| 2 | مغنى قراء مختصر ، ج2.pdf | 100 | 200 / 445 | in progress | 2026-12-30 | الفقه المالكي | gibraltariq |
+| 3 | مغنى قراء مختصر ، ج3.pdf | 100 | 0 / 521 | waiting | | الفقه المالكي | gibraltariq |
+| 4 | مغنى قراء مختصر ،ج4.pdf | 100 | 0 / 541 | waiting | | الفقه المالكي | gibraltariq |
+| 5 | حاشية الرهوني ج1.pdf | 20 | 0 / 442 | waiting | | الفقه المالكي |  |
+| 6 | حاشية الرهوني ج2.pdf | 20 | 0 / 468 | waiting | | الفقه المالكي |  |
+| 7 | حاشية الرهوني ج3.pdf | 20 | 0 / 294 | waiting | | الفقه المالكي |  |
+| 8 | حاشية الرهوني ج4.pdf | 20 | 0 / 276 | waiting | | الفقه المالكي |  |
+| 9 | حاشية الرهوني ج5.pdf | 20 | 0 / 413 | waiting | | الفقه المالكي |  |
+| 10 | حاشية الرهوني ج6.pdf | 20 | 0 / 364 | waiting | | الفقه المالكي |  |
+| 11 | حاشية الرهوني ج7.pdf | 20 | 0 / 526 | waiting | | الفقه المالكي |  |
+| 12 | حاشية الرهوني ج8.pdf | 20 | 0 / 358 | waiting | | الفقه المالكي |  |
+| 13 | تحفة_المريد_شرح_جوهرة_التوحيد.pdf | 100 | 0 / 253 | waiting | | العقيدة |  |
 
 ## Not in the queue
 PDFs found in this folder but not listed above. Move a line into the table to start it.
