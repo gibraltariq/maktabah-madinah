@@ -16,6 +16,7 @@ Two or more people can digitize at once. The owner is `gibraltariq`. A collabora
 ## Weekly run cap (check before typing)
 This job runs in the cloud and cannot read the usage page, so runs are capped instead.
 RUNS_PER_WEEK: 10 (per person; a collaborator's task may state a different number)
+Owner only, week starting Monday 2026-12-28 08:30: the cap is 15. From Monday 2027-01-04 08:30 it is RUNS_PER_WEEK again.
 A week starts Monday 08:30 Asia/Calcutta. Count this week's lines that typed pages in your own log: the owner's is the run log in to-digitize/QUEUE.md, a collaborator's is `to-digitize/log/<username>.md`. At or above the cap: type nothing, say so in one line, stop.
 
 ## Where this lives
