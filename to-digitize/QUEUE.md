@@ -17,6 +17,7 @@ Books are digitized from top to bottom. Reorder the lines to change the order. "
 | 11 | حاشية الرهوني ج7.pdf | 20 | 0 / 526 | waiting | | الفقه المالكي |  |
 | 12 | حاشية الرهوني ج8.pdf | 20 | 0 / 358 | waiting | | الفقه المالكي |  |
 | 13 | تحفة_المريد_شرح_جوهرة_التوحيد.pdf | 100 | 0 / 253 | waiting | | العقيدة |  |
+| 14 | عمل أهل المدينة بين مصطلحات مالك وآراء الأصوليين.pdf | 100 | 0 / 568 | waiting | | أصول الفقه |  |
 
 ## Not in the queue
 PDFs found in this folder but not listed above. Move a line into the table to start it.
