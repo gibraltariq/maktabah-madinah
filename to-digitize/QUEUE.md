@@ -6,7 +6,7 @@ Books are digitized from top to bottom. Reorder the lines to change the order. "
 |---|-----|---------------|------------|--------|----------|-------|------------|
 | 1 | مغنى قراء مختصر ، ج1.pdf | 100 | 505 / 505 | done | 2026-12-29 | الفقه المالكي | gibraltariq |
 | 2 | مغنى قراء مختصر ، ج2.pdf | 100 | 445 / 445 | done | 2026-12-31 | الفقه المالكي | gibraltariq |
-| 3 | مغنى قراء مختصر ، ج3.pdf | 100 | 300 / 521 | in progress | 2027-01-01 | الفقه المالكي | gibraltariq |
+| 3 | مغنى قراء مختصر ، ج3.pdf | 100 | 400 / 521 | in progress | 2027-01-01 | الفقه المالكي | gibraltariq |
 | 4 | مغنى قراء مختصر ،ج4.pdf | 100 | 0 / 541 | waiting | | الفقه المالكي | gibraltariq |
 | 5 | حاشية الرهوني ج1.pdf | 20 | 0 / 442 | waiting | | الفقه المالكي |  |
 | 6 | حاشية الرهوني ج2.pdf | 20 | 0 / 468 | waiting | | الفقه المالكي |  |
@@ -34,6 +34,7 @@ PDFs found in this folder but not listed above. Move a line into the table to st
 
 ## Run log
 (newest first; one line per run)
+- 2027-01-01: مغني قراء المختصر ج3, pages 301-400 added (400/521), check passed; run 12 of 15 this week. Next: ج3 from page 401.
 - 2027-01-01: مغني قراء المختصر ج3, pages 201-300 added (300/521), check passed; run 11 of 15 this week. Next: ج3 from page 301.
 - 2026-12-31: مغني قراء المختصر ج3, pages 101-200 added (200/521), check passed; run 10 of 15 this week. Next: ج3 from page 201.
 - 2026-12-31: مغني قراء المختصر ج3, pages 1-100 added (100/521), check passed; run 9 of 10 this week. Next: ج3 from page 101.
