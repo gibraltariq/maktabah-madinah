@@ -35,6 +35,7 @@ PDFs found in this folder but not listed above. Move a line into the table to st
 
 ## Run log
 (newest first; one line per run)
+- 2027-01-02: no pages typed; weekly cap reached (15 of 15 runs since Monday 2026-12-28 08:30 IST). Next: مغني قراء المختصر ج4 from page 101, after Monday 2027-01-04 08:30 IST.
 - 2027-01-02: مغني قراء المختصر ج4, pages 1-100 added (100/541), check passed; run 15 of 15 this week (cap reached until Monday 2027-01-04 08:30 IST). Page ranges in footnotes are typed in the book's usual order (e.g. 33/7-32). Next: ج4 from page 101.
 - 2027-01-01: مغني قراء المختصر ج3, pages 501-521 added (521/521, volume finished, PDF moved to done-digitizing/), check passed; run 14 of 15 this week. Next: ج4 from page 1.
 - 2027-01-01: مغني قراء المختصر ج3, pages 401-500 added (500/521), check passed; run 13 of 15 this week. Page ranges in footnotes on pages 403, 431 and 485 are typed in the book's usual order (e.g. 137/6-136). Next: ج3 from page 501.
